@@ -2,7 +2,7 @@
 
 Build a real mobile app that runs on **iOS and Android** from one codebase: it fetches live data from a public **REST API**, shows a scrollable list and a detail screen with **navigation**, caches data locally, and handles loading/error states like a real product. Pick any public API (movies, GitHub repos, recipes, crypto prices — your pick).
 
-**📘 Full step-by-step guide:** https://alignresume.com/projects/react-native-mobile-app/
+**📘 Full step-by-step guide:** https://alignresume.com/projects/mobile-app-project/
 
 > Build it under **your own GitHub account**, committing per milestone. This repo is a **starter scaffold** — stubs with TODOs, not a finished app. Clone it, then fill in the TODOs yourself.
 
